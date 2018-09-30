@@ -1,5 +1,9 @@
 # 433T30D LoRa KISS TNC wiki
 
+Look on https://www.aliexpress.com/ item # 32810263722 (put this number in the search field)
+Watch CDSENET Official Store on Aliexpress, they often sale two items for reduced price.
+I got two devices for 35$, free shipping.
+
 Case top:
 
 ![Case top](https://github.com/isavitsky/433T30D-LoRa-KISS-TNC/raw/master/img/case_top.png)
